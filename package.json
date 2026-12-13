@@ -1,5 +1,5 @@
 {
-  "name": "my-app",
+  "name": "cardia-care-rag",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -9,9 +9,19 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@datastax/astra-db-ts": "^2.3.0",
+    "@langchain/classic": "^1.0.62",
+    "@langchain/community": "^1.1.29",
+    "@langchain/core": "^1.5.1",
+    "@langchain/openai": "^1.8.5",
+    "@langchain/textsplitters": "^1.0.2",
+    "cheerio": "^1.2.0",
+    "ipaddr.js": "^2.5.0",
     "next": "16.4.6",
+    "openai": "^7.65.0",
     "react": "19.3.0",
-    "react-dom": "19.3.0"
+    "react-dom": "19.3.0",
+    "unpdf": "^2.2.3"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
